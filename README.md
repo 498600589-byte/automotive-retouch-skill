@@ -14,6 +14,8 @@ The example retains the photographer's deliberately blurred tea-leaf foreground 
 
 - Remove paint dust, unrelated people, background vehicles, wires, balloons, and clutter, including remaining reflections and shadows.
 - Use soft, directional light to describe body contours while preserving the differences between metal, glass, leather, and plastic.
+- Darken a distracting background separately and shape broad highlights across the hood, fenders, or shoulder line. Reduce busy reflections while keeping paint texture and panel edges crisp.
+- Remove selected parking locks and their shadows, then check that pavement markings, sill lines, and tire contact shadows still connect naturally.
 - Preserve foreground, midground, background, depth of field, and occlusion rather than flattening the composition.
 - Supply actual references for the same vehicle's wheels, lights, and badges, then check each area for generative changes.
 - Track batches and actual output dimensions, and create labeled before/after or three-version comparisons. Skip incomplete sets instead of fabricating missing versions.
@@ -120,7 +122,7 @@ flowchart LR
     G -->|Meets the intended use| I[Save separately and compare versions]
 ```
 
-Reference guidance gives the model more evidence; it does not provide a pixel-level lock. Full-image editing can reinterpret lights, lettering, and wheel spokes. Reference nodes on a canvas do not automatically create protective masks. The stricter the geometry requirements, the more important it is to preserve original vehicle pixels, restrict generation to environmental regions, and adjust the vehicle's lighting with non-generative tools. See the [Skill instructions](skills/automotive-retouch/SKILL.md), [prompt templates](skills/automotive-retouch/references/prompts.md), and [review checklist](skills/automotive-retouch/references/quality.md) for details. These supporting documents are currently in Chinese.
+Reference guidance gives the model more evidence; it does not provide a pixel-level lock. Full-image editing can reinterpret lights, lettering, and wheel spokes. Reference nodes on a canvas do not automatically create protective masks. The stricter the geometry requirements, the more important it is to preserve original vehicle pixels, restrict generation to environmental regions, and adjust the vehicle's lighting with non-generative tools. The supporting documents are in Chinese. [Skill instructions](skills/automotive-retouch/SKILL.md) · [Relighting and local cleanup](skills/automotive-retouch/references/relighting.md) · [Prompt templates](skills/automotive-retouch/references/prompts.md) · [Review checklist](skills/automotive-retouch/references/quality.md)
 
 ## Important considerations
 
