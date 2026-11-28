@@ -6,6 +6,17 @@ Designed for static automotive photography, interiors, component close-ups, and 
 
 Lighting reference artist: **Yingchuan (颍川)** | Skill workflow design: **A Gao (阿糕)**
 
+## Vehicle Relighting and Paint Cleanup
+
+For static shots where the background competes with the car or dark paint hides its shape, adjust the scene and vehicle separately using the original photograph.
+
+1. **Darken the surroundings.** Bring down distracting background highlights and add a gradual corner vignette so the car stands out.
+2. **Light the body along its curves.** Shape a broad highlight across the hood, fenders, or shoulder line to reveal the bodywork. Follow the original light direction and keep the contact shadows.
+3. **Keep the paint crisp.** Reduce busy reflections and spot-clean dirt. Preserve paint texture, panel gaps, wheel spokes, and the original lettering.
+4. **Remove selected distractions.** Clean up parking locks, their bases and shadows, and check the pavement and body edges where they overlap.
+
+Inspect the full frame for natural lighting, then zoom in to compare decals, wheel center badges, and light shapes with the original. [Read the step-by-step workflow](skills/automotive-retouch/references/relighting.md).
+
 ![Static tea-garden photograph: original and Image retouch](docs/assets/tea-garden-comparison.jpg)
 
 The example retains the photographer's deliberately blurred tea-leaf foreground while refining the paintwork, background, and lighting. It is an actual generated preview. Small badges, lights, and wheels still require comparison with the original photograph; an attractive overall result does not establish production readiness.
@@ -14,8 +25,6 @@ The example retains the photographer's deliberately blurred tea-leaf foreground 
 
 - Remove paint dust, unrelated people, background vehicles, wires, balloons, and clutter, including remaining reflections and shadows.
 - Use soft, directional light to describe body contours while preserving the differences between metal, glass, leather, and plastic.
-- Darken a distracting background separately and shape broad highlights across the hood, fenders, or shoulder line. Reduce busy reflections while keeping paint texture and panel edges crisp.
-- Remove selected parking locks and their shadows, then check that pavement markings, sill lines, and tire contact shadows still connect naturally.
 - Preserve foreground, midground, background, depth of field, and occlusion rather than flattening the composition.
 - Supply actual references for the same vehicle's wheels, lights, and badges, then check each area for generative changes.
 - Track batches and actual output dimensions, and create labeled before/after or three-version comparisons. Skip incomplete sets instead of fabricating missing versions.
