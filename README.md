@@ -11,11 +11,11 @@ Lighting reference artist: **Yingchuan (颍川)** | Skill workflow design: **A G
 For static shots where the background competes with the car or dark paint hides its shape, adjust the scene and vehicle separately using the original photograph.
 
 1. **Darken the surroundings.** Bring down distracting background highlights and add a gradual corner vignette so the car stands out.
-2. **Light the body along its curves.** Shape a broad highlight across the hood, fenders, or shoulder line to reveal the bodywork. Follow the original light direction and keep the contact shadows.
+2. **Light the body along its curves.** Shape a broad highlight across the hood, fenders, or shoulder line. For a sunlit finish, warm the illuminated surfaces and preserve the depth of the shaded paint. Follow the original light direction and keep the contact shadows.
 3. **Keep the paint crisp.** Reduce busy reflections and spot-clean dirt. Preserve paint texture, panel gaps, wheel spokes, and the original lettering.
 4. **Remove selected distractions.** Clean up parking locks, their bases and shadows, and check the pavement and body edges where they overlap.
 
-Inspect the full frame for natural lighting, then zoom in to compare decals, wheel center badges, and light shapes with the original. [Read the step-by-step workflow](skills/automotive-retouch/references/relighting.md).
+Inspect the full frame for natural lighting, then zoom in to compare decals, wheel center badges, and light shapes with the original. [Step-by-step workflow](skills/automotive-retouch/references/relighting.md) · [Sunlight prompt](skills/automotive-retouch/references/prompts.md#静态车身的阳光布光)
 
 ![Static tea-garden photograph: original and Image retouch](docs/assets/tea-garden-comparison.jpg)
 
